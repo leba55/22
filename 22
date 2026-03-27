@@ -1,0 +1,48 @@
+#include <iostream>
+#include <cstdlib>
+
+using namespace std;
+int main()
+{
+	setlocale(0, "");
+	int arrInt[10] = { 1, 20, 13, 44, 75, 96, 27, 8, 92, 0 };
+	short arrSh[10] = { 20, 241, 537, 24, 9065, 2415, 12, 673, 576, 505 };
+	long arrLo[10] = { 7466, 2251, 46, 21536, 7553, 86462, 125452, 8, 123342, 954346 };
+	float arrFl[10] = { 235.246, 12.3525, 64.2345, 124421.5, 543.34, 1134, 643.23, 757.435, 13453.53, 999 };
+	double arrDo[10] = { 12525.54, 1245.23, 64275.34, 23563.64, 336326.55644, 25453.453, 23535.54, 222555, 7656.34, 75622.4242, };
+	char arrCh[10] = { 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'I', 'H', 'J' };
+	bool arrBo[10] = { 1, 1, 0, 1, 0, 0, 0, 1, 0, 1 };
+	string arrSt[10] = { "Venom", "Z", "Hello", "World", "Dog", "Cat", "Kadadad", "Vena", "Mars", "House" };
+	cout << "[+]Массив int:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrInt[" << i << "] | Значение: " << arrInt[i] << endl;
+	}
+	cout << "[+]Массив short:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrSh[" << i << "] | Значение: " << arrSh[i] << endl;
+	}
+	cout << "[+]Массив long:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrLo[" << i << "] | Значение: " << arrLo[i] << endl;
+	}
+	cout << "[+]Массив float:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrFl[" << i << "] | Значение: " << arrFl[i] << endl;
+	}
+	cout << "[+]Массив double:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrDo[" << i << "] | Значение: " << arrDo[i] << endl;
+	}
+	cout << "[+]Массив char:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrCh[" << i << "] | Значение: " << arrCh[i] << endl;
+	}
+	cout << "[+]Массив bool:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrBo[" << i << "] | Значение: " << arrBo[i] << endl;
+	}
+	cout << "[+]Массив string:" << endl;
+	for (int i = 0; i < 10; i++) {
+		cout << "[+] arrSt[" << i << "] | Значение: " << arrSt[i] << endl;
+	}
+}
